@@ -1,0 +1,337 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #FFE7AE;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    background-color: #FFE7AE;
+}
+
+.sidebar {
+    width: 120px;
+    background-color: #ef3340;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.sidebarNav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 10px;
+}
+
+.sidebarLink {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.sidebarLink:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.sidebarLink.active {
+    background: rgba(255, 255, 255, 0.3);
+    text-decoration: underline;
+}
+
+.sidebarBottom {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+.logoutBtn {
+    background: #2c2c2c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    width: 56px;
+    height: 30px;
+    font-size: 13px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    flex: 1;
+    padding: 30px 20px;
+    background-color: #FFE7AE;
+}
+
+.sectionTitle {
+    font-size: 22px;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.error,
+.success {
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.error {
+    color: #b42318;
+    background: #fff1f0;
+    border: 1px solid #f5c2c7;
+}
+
+.success {
+    color: #166534;
+    background: #ecfdf3;
+    border: 1px solid #bbf7d0;
+}
+
+.editLayout {
+    display: grid;
+    grid-template-columns: minmax(280px, 380px) 1fr;
+    gap: 20px;
+}
+
+.formCard,
+.pedidosCard {
+    background: #ececec;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.formCard h3,
+.pedidosCard h3 {
+    margin: 0 0 15px;
+    color: #222;
+    font-size: 18px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.inputGroup {
+    margin-bottom: 15px;
+}
+
+.inputGroup label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.inputGroup input,
+.inputGroup select {
+    width: 100%;
+    height: 40px;
+    border-radius: 6px;
+    border: 1px solid #999;
+    padding: 0 12px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.inputGroup input:focus,
+.inputGroup select:focus {
+    border-color: #2B2D42;
+}
+
+.saveBtn,
+.backBtn {
+    width: 100%;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.saveBtn {
+    background: #2B2D42;
+}
+
+.saveBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.backBtn {
+    background: #6b7280;
+}
+
+.saveBtn:hover,
+.backBtn:hover {
+    opacity: 0.9;
+}
+
+.pedidosHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.pedidosHeader p {
+    margin: 4px 0 0;
+    color: #555;
+    font-size: 13px;
+}
+
+.statusBadge {
+    flex: 0 0 auto;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.livre {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.ocupada {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.empty {
+    margin: 0;
+    padding: 18px;
+    border-radius: 8px;
+    background: #fff9e6;
+    color: #66521b;
+    text-align: center;
+}
+
+.pedidosList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pedidoCard {
+    background: #fef9e7;
+    border-radius: 8px;
+    padding: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.pedidoTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.pedidoTop strong {
+    font-size: 16px;
+    color: #222;
+}
+
+.pedidoTop span {
+    padding: 3px 10px;
+    border-radius: 10px;
+    background: #e0e7ff;
+    color: #3730a3;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.itens {
+    margin: 0 0 12px;
+    color: #333;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.pedidoFooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    color: #555;
+    font-size: 12px;
+}
+
+.pedidoFooter strong {
+    color: #222;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .editLayout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .mesasGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 15px;
+    }
+
+    .sidebarNav {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 8px;
+    }
+
+    .sidebarLink {
+        font-size: 12px;
+        padding: 8px 4px;
+    }
+
+    .content {
+        padding: 20px 12px;
+    }
+
+    .formCard,
+    .pedidosCard {
+        padding: 16px;
+    }
+
+    .pedidosHeader,
+    .pedidoFooter {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

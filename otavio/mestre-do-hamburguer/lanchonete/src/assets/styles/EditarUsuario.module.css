@@ -1,0 +1,95 @@
+.pageContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #FFE7AE;
+}
+
+.box {
+  max-width: 520px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.subtitle {
+  color: #666;
+  margin-top: -6px;
+  margin-bottom: 18px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inputGroup label {
+  font-weight: 600;
+  color: #333;
+}
+
+.inputGroup input,
+.inputGroup select {
+  border: 1px solid #d6c2b3;
+  border-radius: 10px;
+  padding: 5px;
+  font-size: 15px;
+}
+
+.ativoGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: -8px;
+}
+
+.ativoGroup label {
+  font-weight: 600;
+  color: #333;
+}
+
+.ativoGroup select {
+  border: 1px solid #d6c2b3;
+  border-radius: 10px;
+  padding: 5px;
+  font-size: 15px;
+}
+
+.button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: #2B2D42;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #2B2D42;
+}
+
+.error {
+  color: #b42318;
+  background: #fff1f0;
+  border: 1px solid #f5c2c7;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.success {
+  color: #067647;
+  background: #ecfdf3;
+  border: 1px solid #a7f3d0;
+  border-radius: 10px;
+  padding: 10px;
+}

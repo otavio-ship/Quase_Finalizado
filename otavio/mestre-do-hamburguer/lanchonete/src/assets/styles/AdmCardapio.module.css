@@ -1,0 +1,192 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #FFE7AE;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    background-color: #FFE7AE;
+}
+
+.sidebar {
+    width: 120px;
+    background-color: #ef3340;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 0 20px 0;
+}
+
+.sidebarNav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 10px;
+}
+
+.sidebarLink {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.sidebarLink:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.sidebarLink.active {
+    background: rgba(255, 255, 255, 0.3);
+    text-decoration: underline;
+}
+
+.sidebarBottom {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+.logoutBtn {
+    background: #2c2c2c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    width: 40px;
+    height: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    flex: 1;
+    padding: 30px 20px;
+}
+
+.sectionTitle {
+    font-size: 24px;
+    color: #6D4C41;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.lanchesContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 0 20px;
+}
+
+@media (max-width: 768px) {
+    .lanchesContainer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .lanchesContainer {
+        grid-template-columns: 1fr;
+    }
+}
+
+.lancheCard {
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    gap: 10px;;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.lancheCard img {
+    width: auto;
+    height: 120px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.lancheCard h3 {
+    margin: 10px 0;
+    color: #333;
+    font-size: 18px;
+}
+
+.lancheCard .price {
+    color: #2e7d32;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.lancheCard .descricao {
+    font-size: 12px;
+    color: #666;
+    margin: 8px 0;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.editBtn, .deleteBtn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.editBtn {
+    background: #2B2D42;
+    color: white;
+}
+
+.editBtn:hover {
+    background: #2B2D42;
+}
+
+.deleteBtn {
+    background: #2B2D42;
+    color: white;
+}
+
+.deleteBtn:hover {
+    background: #2B2D42;
+}
+
+.addBtn {
+    display: flex;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px solid #222;
+    background: transparent;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+    transition: background 0.2s;
+    margin: 0 auto;
+}
+
+.addBtn:hover {
+    background: floralwhite;
+}
